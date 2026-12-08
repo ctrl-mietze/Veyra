@@ -35,17 +35,6 @@ See the repository LICENSE, NOTICE and docs/UPSTREAM_MODIFICATIONS.md.
 
 # Veyra Root
 
-**Source lineage and credits:** Veyra Root is a separately maintained derivative
-of [Root My Galaxy Next](https://github.com/rushiranpise/Root-My-Galaxy-Next)
-by rushiranpise (Rushi Ranpise) and contributors, which derives from
-[Root My Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy) by BuSung-dev
-and contributors. Veyra includes inherited upstream code and Veyra-specific
-modifications; we do not claim authorship of the entire original codebase.
-
-[NOTICE](NOTICE) | [Third-party research and credits](docs/THIRD_PARTY_RESEARCH.md) |
-[Upstream modification inventory](docs/UPSTREAM_MODIFICATIONS.md).
-
-
 **Veyra Root** is an Android root, kernel-research and privileged-device-management project built around one rule:
 
 > **Exact evidence before kernel writes.**
@@ -337,6 +326,18 @@ APK checksums are published with each GitHub release.
 The Public-v2 source baseline completed:
 
 **796 / 796 unit tests passed — 0 failures · 0 errors · 0 skipped**
+
+## Source lineage & credits
+
+**Source lineage and credits:** Veyra Root is a separately maintained derivative
+of [Root My Galaxy Next](https://github.com/rushiranpise/Root-My-Galaxy-Next)
+by rushiranpise (Rushi Ranpise) and contributors, which derives from
+[Root My Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy) by BuSung-dev
+and contributors. Veyra includes inherited upstream code and Veyra-specific
+modifications; we do not claim authorship of the entire original codebase.
+
+[NOTICE](NOTICE) | [Third-party research and credits](docs/THIRD_PARTY_RESEARCH.md) |
+[Upstream modification inventory](docs/UPSTREAM_MODIFICATIONS.md).
 
 ---
 
