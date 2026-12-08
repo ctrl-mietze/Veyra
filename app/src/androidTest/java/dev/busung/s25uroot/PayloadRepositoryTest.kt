@@ -1,3 +1,10 @@
+/*
+ * Veyra modification notice: modified from the Root My Galaxy Next source tree.
+ * Upstream: rushiranpise and contributors; Root My Galaxy: BuSung-dev and contributors.
+ * Modification: package declaration changed for Veyra.
+ * See the repository LICENSE, NOTICE and docs/UPSTREAM_MODIFICATIONS.md.
+ */
+
 package ctrl.mietze.veyraroot
 
 import androidx.test.core.app.ApplicationProvider

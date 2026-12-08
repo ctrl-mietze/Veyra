@@ -5,8 +5,14 @@ Parts of CVeyra's privacy-module behavior, package networking control research, 
 Shizuku-Next
 Repository: https://github.com/rushiranpise/Shizuku-Next
 Reference release: v14.0.13-next
-License: GNU General Public License v3.0
+Revision: 876edaa54190d64ce9119c7a6b5c9d32ce5d8b91
+License at the referenced repository revision: Apache License 2.0
+License text: SHIZUKU_NEXT_APACHE-2.0.txt
+https://github.com/rushiranpise/Shizuku-Next/blob/876edaa54190d64ce9119c7a6b5c9d32ce5d8b91/LICENSE
 
 Veyra does not copy Shizuku-Next's visual design. CVeyra uses its own UI, privilege model, VeyraKSU integration, backup/migration flow, firewall persistence layer, and permission-provider architecture.
 
-This notice is bundled with Veyra source/assets to preserve attribution for the referenced GPL-licensed work.
+This notice is bundled with Veyra source/assets to preserve attribution for the referenced work.
+
+Credit: rushiranpise and contributors to Shizuku-Next and original Shizuku.
+Separate third-party component terms remain applicable.

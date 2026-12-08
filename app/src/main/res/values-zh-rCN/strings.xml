@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+Veyra modification notice: modified from the Root My Galaxy Next source tree.
+Upstream: rushiranpise and contributors; Root My Galaxy: BuSung-dev and contributors.
+Modification: adapted for Veyra.
+See the repository LICENSE, NOTICE and docs/UPSTREAM_MODIFICATIONS.md.
+-->
+
 <resources>
     <string name="app_name">Veyra Root</string><string name="nav_overview">主页</string><string name="nav_history">运行记录</string><string name="nav_settings">设置</string>
     <string name="install_confirm_title">安装 KernelSU？</string><string name="install_confirm_body">应用将验证支持配置，然后从 GitHub 下载并运行 exploit 与 KernelSU payload。</string>

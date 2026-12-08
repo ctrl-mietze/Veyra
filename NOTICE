@@ -1,0 +1,50 @@
+Veyra Root
+Third-party attribution and modification notices
+
+Veyra Root is a separately maintained derivative of Root My Galaxy Next.
+Its original codebase includes upstream source code, resources and other
+materials; Veyra does not claim authorship of the entire inherited codebase.
+
+Original projects and contributors
+
+Root My Galaxy Next - rushiranpise (Rushi Ranpise) and contributors
+https://github.com/rushiranpise/Root-My-Galaxy-Next
+Source baseline: 81b82502e3dd223bfa0a1a6c448e1c1339ff7d7b
+Upstream license: Apache License, Version 2.0.
+
+Root My Galaxy - BuSung-dev and contributors
+https://github.com/BuSung-dev/Root-My-Galaxy
+Upstream license: Apache License, Version 2.0.
+
+The Root My Galaxy Next upstream README also identifies Root My Galaxy
+Extended as an intermediate source of upstream changes. Credit is due
+to its contributors; its exact revision was not established in this review.
+
+Shizuku-Next - rushiranpise and contributors to Shizuku-Next and Shizuku
+https://github.com/rushiranpise/Shizuku-Next
+Reference release: v14.0.13-next
+Revision: 876edaa54190d64ce9119c7a6b5c9d32ce5d8b91
+License at the referenced repository revision: Apache License, Version 2.0.
+See CVEYRA_SHIZUKU_NEXT_NOTICE.txt for the CVeyra reference.
+
+Modifications
+
+Veyra contributors have modified inherited materials, including package
+declarations and other project-specific adaptations. Modified inherited
+text files carry modification notices. Existing copyright, attribution
+and license notices remain applicable. The Gradle wrapper retains its
+original author and license notices.
+
+The bundled file app/src/main/jniLibs/arm64-v8a/libcve43499root.so
+differs in bytes from its counterpart in the referenced Root My Galaxy
+Next source tree. Its modification is recorded in this notice and
+docs/UPSTREAM_MODIFICATIONS.md. Exact build provenance and any
+component-specific license requirements remain to be established.
+
+Rights in upstream materials remain with their respective rights holders.
+This notice does not replace the Apache License 2.0 or any applicable
+component-specific license or attribution requirements.
+See docs/THIRD_PARTY_RESEARCH.md and docs/UPSTREAM_MODIFICATIONS.md at
+https://github.com/ctrl-mietze/Veyra.
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

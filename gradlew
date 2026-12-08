@@ -1,4 +1,9 @@
 #!/bin/sh
+# Veyra modification notice: modified from the Root My Galaxy Next source tree.
+# Upstream: rushiranpise and contributors; Root My Galaxy: BuSung-dev and contributors.
+# Modification: adapted for Veyra.
+# See the repository LICENSE, NOTICE and docs/UPSTREAM_MODIFICATIONS.md.
+
 
 #
 # Copyright © 2015 the original authors.

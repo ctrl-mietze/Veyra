@@ -1,3 +1,10 @@
+<!--
+Veyra modification notice: modified from the Root My Galaxy Next source tree.
+Upstream: rushiranpise and contributors; Root My Galaxy: BuSung-dev and contributors.
+Modification: adapted for Veyra.
+See the repository LICENSE, NOTICE and docs/UPSTREAM_MODIFICATIONS.md.
+-->
+
 <p align="center">
   <img src="assets/veyra-root-banner.jpg" alt="Veyra Root — Exact evidence before kernel writes" width="100%">
 </p>
@@ -27,6 +34,17 @@
 ---
 
 # Veyra Root
+
+**Source lineage and credits:** Veyra Root is a separately maintained derivative
+of [Root My Galaxy Next](https://github.com/rushiranpise/Root-My-Galaxy-Next)
+by rushiranpise (Rushi Ranpise) and contributors, which derives from
+[Root My Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy) by BuSung-dev
+and contributors. Veyra includes inherited upstream code and Veyra-specific
+modifications; we do not claim authorship of the entire original codebase.
+
+[NOTICE](NOTICE) | [Third-party research and credits](docs/THIRD_PARTY_RESEARCH.md) |
+[Upstream modification inventory](docs/UPSTREAM_MODIFICATIONS.md).
+
 
 **Veyra Root** is an Android root, kernel-research and privileged-device-management project built around one rule:
 
@@ -272,7 +290,7 @@ Current research references include public work from:
 - [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 - [ZProtons/android_kernel_vivo_kona](https://github.com/ZProtons/android_kernel_vivo_kona)
 
-Veyra Root evolved from work based on **Root My Galaxy Next / Root My Galaxy** and retains compatibility code where required. Those projects and other referenced repositories remain the work of their respective authors.
+Veyra Root directly derives from [Root My Galaxy Next](https://github.com/rushiranpise/Root-My-Galaxy-Next) by rushiranpise and contributors, based on [Root My Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy) by BuSung-dev and contributors. The upstream materials and original authorship are acknowledged in [NOTICE](NOTICE).
 
 See [THIRD_PARTY_RESEARCH.md](docs/THIRD_PARTY_RESEARCH.md).
 

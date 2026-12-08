@@ -1,0 +1,244 @@
+# Upstream modification inventory
+
+Reviewed Veyra revision: c5d8246e972bf5b2704fcd4387650e3f118c59f9
+Compared upstream revision: 81b82502e3dd223bfa0a1a6c448e1c1339ff7d7b
+([Root My Galaxy Next](https://github.com/rushiranpise/Root-My-Galaxy-Next/tree/81b82502e3dd223bfa0a1a6c448e1c1339ff7d7b)).
+
+Of 237 tracked upstream paths, 19 were identical, 139 Kotlin files differed
+only in package declarations, and 79 differed in other ways. Veyra contained
+257 additional paths. These are file counts, not proportions of authorship.
+
+This attribution update adds notices to all 217 modified inherited text files.
+It records the modified binary separately without changing its bytes.
+Existing copyright notices remain applicable.
+
+## Package declaration changes (139 files)
+
+- `app/src/androidTest/java/dev/busung/s25uroot/ExploitUidTest.kt`
+- `app/src/androidTest/java/dev/busung/s25uroot/PayloadRepositoryTest.kt`
+- `app/src/main/java/dev/busung/s25uroot/AdbCredentialStore.kt`
+- `app/src/main/java/dev/busung/s25uroot/AdbKeyManager.kt`
+- `app/src/main/java/dev/busung/s25uroot/AdbMdns.kt`
+- `app/src/main/java/dev/busung/s25uroot/AdbPairing.kt`
+- `app/src/main/java/dev/busung/s25uroot/AdbPairingClient.kt`
+- `app/src/main/java/dev/busung/s25uroot/AdbPairingSetupActivity.kt`
+- `app/src/main/java/dev/busung/s25uroot/ArmedRetry.kt`
+- `app/src/main/java/dev/busung/s25uroot/AutoRootSupport.kt`
+- `app/src/main/java/dev/busung/s25uroot/BootSettle.kt`
+- `app/src/main/java/dev/busung/s25uroot/DeviceSnapshot.kt`
+- `app/src/main/java/dev/busung/s25uroot/DynamicManager.kt`
+- `app/src/main/java/dev/busung/s25uroot/ExploitOverride.kt`
+- `app/src/main/java/dev/busung/s25uroot/ExploitRoutePolicy.kt`
+- `app/src/main/java/dev/busung/s25uroot/FollowedRun.kt`
+- `app/src/main/java/dev/busung/s25uroot/HistoryFilter.kt`
+- `app/src/main/java/dev/busung/s25uroot/InBootRetry.kt`
+- `app/src/main/java/dev/busung/s25uroot/KernelSuFlavor.kt`
+- `app/src/main/java/dev/busung/s25uroot/KernelSuManager.kt`
+- `app/src/main/java/dev/busung/s25uroot/KernelSuManagerRefresh.kt`
+- `app/src/main/java/dev/busung/s25uroot/KernelSuReadiness.kt`
+- `app/src/main/java/dev/busung/s25uroot/KernelSuVersion.kt`
+- `app/src/main/java/dev/busung/s25uroot/LogFilter.kt`
+- `app/src/main/java/dev/busung/s25uroot/LogFollow.kt`
+- `app/src/main/java/dev/busung/s25uroot/ManagerOffer.kt`
+- `app/src/main/java/dev/busung/s25uroot/ModuleServices.kt`
+- `app/src/main/java/dev/busung/s25uroot/NavBarScroll.kt`
+- `app/src/main/java/dev/busung/s25uroot/NetworkReach.kt`
+- `app/src/main/java/dev/busung/s25uroot/PartitionReadOnly.kt`
+- `app/src/main/java/dev/busung/s25uroot/PipeBudget.kt`
+- `app/src/main/java/dev/busung/s25uroot/ReadOnlyWallUi.kt`
+- `app/src/main/java/dev/busung/s25uroot/RootRecovery.kt`
+- `app/src/main/java/dev/busung/s25uroot/RootRecoveryUi.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunActionBar.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunAnswer.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunCatching.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunDeepLink.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunFailure.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunInFlight.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunLimits.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunNotification.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunStopSignal.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunTermination.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunVerdict.kt`
+- `app/src/main/java/dev/busung/s25uroot/ScrollToTop.kt`
+- `app/src/main/java/dev/busung/s25uroot/ShizukuBootService.kt`
+- `app/src/main/java/dev/busung/s25uroot/ShizukuController.kt`
+- `app/src/main/java/dev/busung/s25uroot/ShizukuIntentStarter.kt`
+- `app/src/main/java/dev/busung/s25uroot/ShizukuStartCoordinator.kt`
+- `app/src/main/java/dev/busung/s25uroot/ShizukuStarter.kt`
+- `app/src/main/java/dev/busung/s25uroot/StagingSweep.kt`
+- `app/src/main/java/dev/busung/s25uroot/SuProbe.kt`
+- `app/src/main/java/dev/busung/s25uroot/SuShell.kt`
+- `app/src/main/java/dev/busung/s25uroot/TargetGap.kt`
+- `app/src/main/java/dev/busung/s25uroot/TargetSearch.kt`
+- `app/src/main/java/dev/busung/s25uroot/VerdictTint.kt`
+- `app/src/main/java/dev/busung/s25uroot/WirelessAdbDiagnostics.kt`
+- `app/src/main/java/dev/busung/s25uroot/ZygoteRestartReport.kt`
+- `app/src/test/java/dev/busung/s25uroot/AdbPairingTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/AppLogFormatTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/AppUpdaterTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ArmedRetryTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ArtifactIntegrityTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ArtifactPinTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/AutoRootDecisionTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/BootSettleTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/CappedReadTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/CommitResponseTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ControlReadingsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/DeletionUndoTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/DeveloperOptionsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/DynamicManagerTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/EmptyStateTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ExploitOverrideTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ExploitPlanTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ExploitRoutePolicyTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/FloatingNavBarTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/FollowedRunTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/HistoryFilterTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/HistoryOpenLookupTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/InBootRetryTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/InstallerStepStateTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/KernelSuFlavorTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/KernelSuManagerRefreshTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/KernelSuManagerTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/KernelSuReadinessTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/KernelSuRuntimeTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/KernelSuVersionTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/LoadVerdictTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/LocalAdbClientTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/LocalPayloadTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/LogFilterTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/LogFollowTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ManagerOfferTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ManagerVersionsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ManifestPermissionTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/NavBarScrollTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/NetworkWaitTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/OfflinePayloadStoreTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/PartitionReadOnlyTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/PayloadSourcesTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/PipeBudgetTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/PublishClaimTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ReadinessTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RebootTargetsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RecoveryRefusalTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RestartShortcutTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RevisionListTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RootRecoveryTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunActionBarTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunAnswerTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunCatchingTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunDeepLinkTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunFailureTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunInFlightTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunLimitsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunNotificationTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunStopSignalTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunTerminationTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunVerdictTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/SettingsCardGroupTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/SettingsSectionsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/SettingsTargetTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ShizukuAvailabilityTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ShizukuStagingTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ShizukuStartRouteTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ShizukuStarterTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ShizukuWaitTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/SourceCoverageTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/Spake2Test.kt`
+- `app/src/test/java/dev/busung/s25uroot/StagedFileIsCurrentTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/StringCopyTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/TargetGapTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/TargetProfileTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/TargetSearchTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/WirelessAdbDiagnosticsTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/WirelessAdbEnableTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/ZygoteRestartReportTest.kt`
+
+## Other modified text files (78 files)
+
+- `.github/workflows/backmerge.yml`
+- `.github/workflows/ci.yml`
+- `.github/workflows/release.yml`
+- `README.md`
+- `app/build.gradle.kts`
+- `app/src/main/AndroidManifest.xml`
+- `app/src/main/cpp/native_probe.c`
+- `app/src/main/java/dev/busung/s25uroot/AdbPairingService.kt`
+- `app/src/main/java/dev/busung/s25uroot/AppLog.kt`
+- `app/src/main/java/dev/busung/s25uroot/AppPreferences.kt`
+- `app/src/main/java/dev/busung/s25uroot/AppUpdater.kt`
+- `app/src/main/java/dev/busung/s25uroot/AttemptedPayload.kt`
+- `app/src/main/java/dev/busung/s25uroot/AutoRootBootReceiver.kt`
+- `app/src/main/java/dev/busung/s25uroot/AutoRootService.kt`
+- `app/src/main/java/dev/busung/s25uroot/DeveloperOptions.kt`
+- `app/src/main/java/dev/busung/s25uroot/Haptics.kt`
+- `app/src/main/java/dev/busung/s25uroot/HistoryLogExporter.kt`
+- `app/src/main/java/dev/busung/s25uroot/InstallActivity.kt`
+- `app/src/main/java/dev/busung/s25uroot/InstallHistory.kt`
+- `app/src/main/java/dev/busung/s25uroot/InstallViewModel.kt`
+- `app/src/main/java/dev/busung/s25uroot/KernelSuRuntime.kt`
+- `app/src/main/java/dev/busung/s25uroot/LocalAdbClient.kt`
+- `app/src/main/java/dev/busung/s25uroot/LocalPayload.kt`
+- `app/src/main/java/dev/busung/s25uroot/MainActivity.kt`
+- `app/src/main/java/dev/busung/s25uroot/NativeProbe.kt`
+- `app/src/main/java/dev/busung/s25uroot/OfflinePayloadStore.kt`
+- `app/src/main/java/dev/busung/s25uroot/PayloadRepository.kt`
+- `app/src/main/java/dev/busung/s25uroot/PayloadSources.kt`
+- `app/src/main/java/dev/busung/s25uroot/PermissionGrant.kt`
+- `app/src/main/java/dev/busung/s25uroot/Readiness.kt`
+- `app/src/main/java/dev/busung/s25uroot/RebootTargets.kt`
+- `app/src/main/java/dev/busung/s25uroot/RebootUi.kt`
+- `app/src/main/java/dev/busung/s25uroot/RecoveryActions.kt`
+- `app/src/main/java/dev/busung/s25uroot/RootMyGalaxyApplication.kt`
+- `app/src/main/java/dev/busung/s25uroot/RootStatusProbe.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunActionReceiver.kt`
+- `app/src/main/java/dev/busung/s25uroot/RunTransport.kt`
+- `app/src/main/java/dev/busung/s25uroot/SettingsSections.kt`
+- `app/src/main/java/dev/busung/s25uroot/SettingsTarget.kt`
+- `app/src/main/java/dev/busung/s25uroot/SiblingInstall.kt`
+- `app/src/main/java/dev/busung/s25uroot/Spake2.kt`
+- `app/src/main/java/dev/busung/s25uroot/StagedResidue.kt`
+- `app/src/main/java/dev/busung/s25uroot/SupportManifest.kt`
+- `app/src/main/java/dev/busung/s25uroot/TemporaryWirelessAdb.kt`
+- `app/src/main/java/dev/busung/s25uroot/WirelessAdbSession.kt`
+- `app/src/main/java/dev/busung/s25uroot/WirelessAdbUi.kt`
+- `app/src/main/java/dev/busung/s25uroot/ui/theme/AppTheme.kt`
+- `app/src/main/res/drawable/ic_app_logo.xml`
+- `app/src/main/res/drawable/ic_launcher_foreground.xml`
+- `app/src/main/res/mipmap-anydpi/ic_launcher.xml`
+- `app/src/main/res/values-de/strings.xml`
+- `app/src/main/res/values-fr/strings.xml`
+- `app/src/main/res/values-ja/strings.xml`
+- `app/src/main/res/values-ko/strings.xml`
+- `app/src/main/res/values-pt-rBR/strings.xml`
+- `app/src/main/res/values-ru/strings.xml`
+- `app/src/main/res/values-tr/strings.xml`
+- `app/src/main/res/values-uz/strings.xml`
+- `app/src/main/res/values-vi/strings.xml`
+- `app/src/main/res/values-zh-rCN/strings.xml`
+- `app/src/main/res/values-zh-rTW/strings.xml`
+- `app/src/main/res/values/colors.xml`
+- `app/src/main/res/values/strings.xml`
+- `app/src/main/res/values/themes.xml`
+- `app/src/main/res/xml/file_paths.xml`
+- `app/src/main/res/xml/shortcuts.xml`
+- `app/src/test/java/dev/busung/s25uroot/AttemptedPayloadTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/BackToTopTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/HistoryLogExportTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/InstallIdentityTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/PermissionGrantTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/RunTransportTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/SharedStagingNameTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/StagedResidueTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/StagingSweepTest.kt`
+- `app/src/test/java/dev/busung/s25uroot/SupportManifestTest.kt`
+- `gradle.properties`
+- `gradlew`
+
+## Modified binary (1 file)
+
+- `app/src/main/jniLibs/arm64-v8a/libcve43499root.so`
+  - Upstream SHA-256: `c6b0612b6bdbd60ded964694284f7e8d81cfff2079abeaf3b8854952c2b49eec`
+  - Reviewed Veyra SHA-256: `ef18aa3842a4ddd677a09882510503de045f1f4366819a73ff34df6f0e258756`
+
+Exact build provenance and component-specific license requirements remain to be verified. No binary was modified by this attribution update.
